@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Libre TV Tools
+GenericName=Android TV manager
+Comment=Manage Android TV, Google TV and Fire TV devices
+Exec=libre-tv-tools
+Icon=libre-tv-tools
+Terminal=false
+Categories=Utility;
+Keywords=adb;android;tv;apk;scrcpy;launcher;
+StartupWMClass=libre-tv-tools

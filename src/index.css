@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* The accents are the four colour keys of a TV remote, and each keeps one meaning:
+   red removes, green is on or fine, yellow needs attention, blue acts. */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #1b2030;
+  --panel: #222940;
+  --raised: #2e3753;
+  --hover: #384364;
+  --line: #333d5a;
+  --text: #eceff7;
+  --muted: #a3adc7;
+  --red: #ff7b84;
+  --green: #55cf95;
+  --yellow: #f3d35c;
+  --blue: #7aaeff;
+  --on-accent: #10172a;
+  --shell: #11151f;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --canvas: #f3f5fa;
+  --panel: #ffffff;
+  --raised: #e6eaf4;
+  --hover: #d8deed;
+  --line: #d5dbe9;
+  --text: #1b2236;
+  --muted: #59637f;
+  --red: #c22f3d;
+  --green: #177a4b;
+  --yellow: #8a6400;
+  --blue: #2a60c8;
+  --on-accent: #ffffff;
+  --shell: #1a1f2d;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-hover: var(--hover);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-red: var(--red);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-blue: var(--blue);
+  --color-on-accent: var(--on-accent);
+  --color-shell: var(--shell);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-canvas text-text font-sans text-sm antialiased;
+    /* Inter would otherwise draw the x in "x86" as a multiplication sign. */
+    font-variant-ligatures: no-contextual;
+    overflow: hidden;
+    user-select: none;
+  }
+  input,
+  textarea,
+  pre,
+  code,
+  .selectable {
+    user-select: text;
+  }
+  button:not(:disabled),
+  summary,
+  label {
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--hover);
+    border: 4px solid transparent;
+    background-clip: content-box;
+    border-radius: 999px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0s !important;
+      transition-duration: 0s !important;
+    }
+  }
+}
+
+.check {
+  appearance: none;
+  display: grid;
+  place-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  border: 1.5px solid var(--muted);
+  border-radius: 4px;
+}
+.check:checked {
+  border-color: var(--blue);
+  background: var(--blue);
+}
+.check:checked::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--on-accent);
+  clip-path: polygon(14% 47%, 0 62%, 40% 100%, 100% 22%, 85% 9%, 39% 71%);
+}
+
+details > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+details > summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-right: 2px;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+details[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.row-lazy,
+.row-tall {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 56px;
+}
+.row-tall {
+  contain-intrinsic-size: auto 84px;
+}

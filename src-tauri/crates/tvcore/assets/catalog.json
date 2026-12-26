@@ -1,0 +1,271 @@
+[
+  {
+    "id": "smarttube", "name": "SmartTube", "category": "Video",
+    "summary": "YouTube without ads, with SponsorBlock and 4K.",
+    "package": "org.smarttube.stable",
+    "source": { "kind": "github", "repo": "yuliskov/SmartTube", "asset": "^SmartTube_stable_.*_{abi}\\.apk$" },
+    "homepage": "https://smarttubeapp.github.io/",
+    "retired": [
+      { "package": "com.teamsmart.videomanager.tv", "reason": "This is the old SmartTube. Some of its versions from November 2025 contained malware. Uninstall it and use the new one." }
+    ]
+  },
+  {
+    "id": "smarttube-beta", "name": "SmartTube beta", "category": "Video",
+    "summary": "Gets fixes first when YouTube changes something. Installs next to the normal version.",
+    "package": "org.smarttube.beta",
+    "source": { "kind": "github", "repo": "yuliskov/SmartTube", "asset": "^SmartTube_beta_.*_{abi}\\.apk$", "prerelease": true },
+    "homepage": "https://smarttubeapp.github.io/"
+  },
+  {
+    "id": "smarttube-bridge", "name": "SmartTube bridge for Google TV", "category": "Video",
+    "summary": "Makes voice search and YouTube links open in SmartTube.",
+    "package": "com.google.android.youtube.tv",
+    "source": { "kind": "url", "url": "https://github.com/yuliskov/SmartTube/releases/download/latest/ATV_SYTV_Bridge.apk" },
+    "homepage": "https://github.com/yuliskov/SmartTube",
+    "replaces": "com.google.android.youtube.tv",
+    "warning": "Removes the official YouTube app and takes its place. Devices with YouTube built in may refuse it; YouTube is then put back."
+  },
+  {
+    "id": "smarttube-bridge-amazon", "name": "SmartTube bridge for Fire TV", "category": "Video",
+    "summary": "Makes Alexa and YouTube links open in SmartTube.",
+    "package": "com.amazon.firetv.youtube",
+    "source": { "kind": "url", "url": "https://github.com/yuliskov/SmartTube/releases/download/latest/Amazon_SYTV_Bridge.apk" },
+    "homepage": "https://github.com/yuliskov/SmartTube",
+    "replaces": "com.amazon.firetv.youtube",
+    "warning": "Removes the official YouTube app and takes its place. Only for Fire TV."
+  },
+  {
+    "id": "stremio", "name": "Stremio", "category": "Video",
+    "summary": "One library for films and series from the add-ons you choose.",
+    "package": "com.stremio.one",
+    "source": { "kind": "play" },
+    "homepage": "https://www.stremio.com/"
+  },
+  {
+    "id": "kodi", "name": "Kodi", "category": "Video",
+    "summary": "Media centre for your own files, network shares and live TV.",
+    "package": "org.xbmc.kodi",
+    "source": { "kind": "play" },
+    "homepage": "https://kodi.tv/"
+  },
+  {
+    "id": "jellyfin", "name": "Jellyfin", "category": "Video",
+    "summary": "Plays films, series, music and live TV from your own Jellyfin server. Open source.",
+    "package": "org.jellyfin.androidtv",
+    "source": { "kind": "github", "repo": "jellyfin/jellyfin-androidtv", "asset": "^jellyfin-androidtv-v[0-9.]+-release\\.apk$" },
+    "homepage": "https://github.com/jellyfin/jellyfin-androidtv"
+  },
+  {
+    "id": "tivimate", "name": "TiviMate", "category": "Live TV",
+    "summary": "IPTV player with a TV guide. Add your provider's playlist.",
+    "package": "ar.tvplayer.tv",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv",
+    "next": "When the TV asks for the playlist address, type it here with Send text."
+  },
+  {
+    "id": "wiseplay", "name": "Wiseplay", "category": "Live TV",
+    "summary": "Plays M3U and W3U lists.",
+    "package": "com.wiseplay",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=com.wiseplay"
+  },
+  {
+    "id": "m3uandroid", "name": "M3UAndroid", "category": "Live TV",
+    "summary": "Open-source IPTV player.",
+    "package": "com.m3u.smartphone",
+    "source": { "kind": "github", "repo": "oxyroid/M3UAndroid", "asset": "_{abi}\\.apk$" },
+    "homepage": "https://github.com/oxyroid/M3UAndroid",
+    "warning": "Play Protect calls it outdated and may block it."
+  },
+  {
+    "id": "jonbobtv", "name": "JonbobTV", "category": "Live TV",
+    "summary": "IPTV player with a TV guide, live sports scores, recording and four channels at once. Not open source.",
+    "package": "com.example.jonbobtivimate",
+    "source": { "kind": "itch", "page": "https://jonboblevy.itch.io/jonbobtv", "asset": "^JonbobTV-([0-9.]+)-release\\.apk$" },
+    "homepage": "https://jonboblevy.itch.io/jonbobtv"
+  },
+  {
+    "id": "owntv", "name": "OwnTV", "category": "Live TV",
+    "summary": "Open-source IPTV player with a TV guide, catch-up, profiles and recording.",
+    "package": "tv.own.owntv",
+    "source": { "kind": "github", "repo": "ahXN00/OwnTV", "asset": "^OwnTV(-{abi}-v[0-9.]+)?\\.apk$" },
+    "homepage": "https://github.com/ahXN00/OwnTV"
+  },
+  {
+    "id": "streamvault", "name": "StreamVault", "category": "Live TV",
+    "summary": "IPTV player with a TV guide, recording and Stremio add-ons.",
+    "package": "com.streamvault.app",
+    "source": { "kind": "github", "repo": "Davidona/StreamVault-IPTV", "asset": "^StreamVault\\.apk$" },
+    "homepage": "https://github.com/Davidona/StreamVault-IPTV"
+  },
+  {
+    "id": "projectivy", "name": "Projectivy Launcher", "category": "Home screens",
+    "summary": "Customisable home screen without ads.",
+    "package": "com.spocky.projengmenu",
+    "source": { "kind": "github", "repo": "spocky/miproja1", "asset": "\\.apk$" },
+    "homepage": "https://github.com/spocky/miproja1",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "ltvlauncher", "name": "LTvLauncher", "category": "Home screens",
+    "summary": "Light, open-source home screen based on FLauncher.",
+    "package": "com.leanbitlab.ltvL",
+    "source": { "kind": "github", "repo": "leanbitlab-org/LtvLauncher", "asset": "{abi}-release\\.apk$" },
+    "homepage": "https://github.com/leanbitlab-org/LtvLauncher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "arclauncher", "name": "Arc Launcher", "category": "Home screens",
+    "summary": "Open-source home screen with Watch Next, video wallpapers and an OLED screensaver. Based on LTvLauncher.",
+    "package": "com.omeda.arc",
+    "source": { "kind": "github", "repo": "meddouribadis/arclauncher", "asset": "-{abi}\\.apk$" },
+    "homepage": "https://github.com/meddouribadis/arclauncher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "monet", "name": "Monet Launcher", "category": "Home screens",
+    "summary": "Takes its colours from your wallpaper, with widgets, folders, profiles and app locks. Not open source.",
+    "package": "com.klevico.monet",
+    "source": { "kind": "github", "repo": "Klevico/Monet-Launcher", "asset": "^monet-launcher\\.apk$" },
+    "homepage": "https://github.com/Klevico/Monet-Launcher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "at4k", "name": "AT4K Launcher", "category": "Home screens",
+    "summary": "A calm grid in the style of Apple TV, without ads. Not open source.",
+    "package": "com.overdevs.at4k",
+    "source": { "kind": "github", "repo": "avadhesh18/at4k", "asset": "^app-release\\.apk$" },
+    "homepage": "https://github.com/avadhesh18/at4k",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "flauncher", "name": "FLauncher", "category": "Home screens",
+    "summary": "A plain grid of apps and nothing else. This is the maintained version; the original is abandoned.",
+    "package": "me.efesser.flauncher",
+    "source": { "kind": "github", "repo": "osrosal/flauncher", "asset": "^flauncher-{abi}-release\\.apk$" },
+    "homepage": "https://github.com/osrosal/flauncher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "salsa", "name": "Salsa TV", "category": "Home screens",
+    "summary": "Home screen with weather, news, sports and a kids mode. Its background follows the colours of the app you select. Not open source.",
+    "package": "ps.salsa.tvlauncher",
+    "source": { "kind": "github", "repo": "OsamaSalsa/Salsa-TV-Launcher", "asset": "^salsa-tv-launcher\\.apk$" },
+    "homepage": "https://github.com/OsamaSalsa/Salsa-TV-Launcher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "aerialviews", "name": "Aerial Views", "category": "Look and remote",
+    "summary": "Screensaver with slow aerial video, or your own files.",
+    "package": "com.neilturner.aerialviews",
+    "source": { "kind": "github", "repo": "theothernt/AerialViews", "asset": "\\.apk$" },
+    "homepage": "https://github.com/theothernt/AerialViews",
+    "next": "Pick it under Screensaver on the Tweaks page."
+  },
+  {
+    "id": "buttonmapper", "name": "Button Mapper", "category": "Look and remote",
+    "summary": "Gives the buttons on the TV's remote other jobs.",
+    "package": "flar2.homebutton",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=flar2.homebutton",
+    "grants": ["android.permission.WRITE_SECURE_SETTINGS"]
+  },
+  {
+    "id": "earcvolume", "name": "eARC Volume", "category": "Sound",
+    "summary": "For TVs with a soundbar or amplifier on HDMI ARC or eARC. Stops it from jumping to full volume after standby, and shows the volume as a number. Open source.",
+    "package": "io.github.nbrideau.earcvolume",
+    "source": { "kind": "github", "repo": "nbrideau/EARC-Volume-Manager", "asset": "^earc-volume-v[0-9.]+\\.apk$", "prerelease": true },
+    "homepage": "https://github.com/nbrideau/EARC-Volume-Manager",
+    "access": ["SYSTEM_ALERT_WINDOW"],
+    "next": "Open it on the TV and follow its setup guide. If it later says that it starts late, run the command it shows on the Advanced page.",
+    "warning": "A beta that its developer has tested on one TV. Needs Android 13 or newer, and does nothing on boxes and sticks."
+  },
+  {
+    "id": "aurora", "name": "Aurora Store, F-Droid build", "category": "App stores",
+    "summary": "Gets apps from Google Play without the Play Store or a Google account. For TVs that have no Play Store. Built and signed by F-Droid; updates come through F-Droid or Flicky.",
+    "package": "com.aurora.store",
+    "source": { "kind": "fdroid" },
+    "homepage": "https://f-droid.org/packages/com.aurora.store/",
+    "access": ["REQUEST_INSTALL_PACKAGES"],
+    "next": "Choose anonymous login when it asks how to sign in.",
+    "warning": "Signed differently from the developer build. To switch from one to the other, uninstall the first; its settings are lost."
+  },
+  {
+    "id": "aurora-dev", "name": "Aurora Store, developer build", "category": "App stores",
+    "summary": "The same app, built and signed by its developers. Updates itself.",
+    "package": "com.aurora.store",
+    "source": { "kind": "gitlab", "project": "AuroraOSS/AuroraStore", "asset": "^AuroraStore-[0-9.]+\\.apk$" },
+    "homepage": "https://gitlab.com/AuroraOSS/AuroraStore",
+    "access": ["REQUEST_INSTALL_PACKAGES"],
+    "next": "Choose anonymous login when it asks how to sign in.",
+    "warning": "Signed differently from the F-Droid build. To switch from one to the other, uninstall the first; its settings are lost."
+  },
+  {
+    "id": "flicky", "name": "Flicky", "category": "App stores",
+    "summary": "F-Droid app store made for TVs. Installs and keeps open-source apps up to date.",
+    "package": "app.flicky",
+    "source": { "kind": "github", "repo": "mlm-games/flicky", "asset": "^flicky-[0-9.]+-{abi}\\.apk$" },
+    "homepage": "https://github.com/mlm-games/flicky",
+    "access": ["REQUEST_INSTALL_PACKAGES"]
+  },
+  {
+    "id": "obtainium", "name": "Obtainium", "category": "App stores",
+    "summary": "Keeps apps from GitHub and similar sites up to date on the TV itself.",
+    "package": "dev.imranr.obtainium",
+    "source": { "kind": "github", "repo": "ImranR98/Obtainium", "asset": "^app-({abi}-)?release\\.apk$" },
+    "homepage": "https://github.com/ImranR98/Obtainium",
+    "access": ["REQUEST_INSTALL_PACKAGES"]
+  },
+  {
+    "id": "adguard", "name": "AdGuard for Android TV", "category": "Tools",
+    "summary": "Blocks ads and trackers in apps. Takes the TV's VPN slot.",
+    "package": "com.adguard.android",
+    "source": { "kind": "github", "repo": "AdguardTeam/AdguardForAndroid", "asset": "^adguard-tv-.*\\.apk$" },
+    "homepage": "https://github.com/AdguardTeam/AdguardForAndroid"
+  },
+  {
+    "id": "fluffy", "name": "Fluffy", "category": "Tools",
+    "summary": "Open-source file manager made for TVs, which also opens common archive types.",
+    "package": "app.fluffy",
+    "source": { "kind": "github", "repo": "mlm-games/Fluffy", "asset": "^fluffy-[0-9.]+-{abi}\\.apk$" },
+    "homepage": "https://github.com/mlm-games/Fluffy",
+    "access": ["MANAGE_EXTERNAL_STORAGE", "REQUEST_INSTALL_PACKAGES"]
+  },
+  {
+    "id": "filemanagerplus", "name": "File Manager +", "category": "Tools",
+    "summary": "File manager that works with a TV remote.",
+    "package": "com.alphainventor.filemanager",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=com.alphainventor.filemanager"
+  },
+  {
+    "id": "shizuku", "name": "Shizuku", "category": "Advanced",
+    "summary": "Lets other apps use ADB rights on the TV. Has to be started again after each restart.",
+    "package": "moe.shizuku.privileged.api",
+    "source": { "kind": "github", "repo": "RikkaApps/Shizuku", "asset": "^shizuku-.*-release\\.apk$" },
+    "homepage": "https://shizuku.rikka.app/",
+    "start": "apk=$(pm path moe.shizuku.privileged.api | head -n 1); apk=${apk#package:}; for starter in ${apk%/*}/lib/*/libshizuku.so; do $starter; exit $?; done"
+  },
+  {
+    "id": "canta", "name": "Canta", "category": "Advanced",
+    "summary": "Removes preinstalled apps from the TV itself. Needs Shizuku.",
+    "package": "io.github.samolego.canta",
+    "source": { "kind": "github", "repo": "samolego/Canta", "asset": "\\.apk$" },
+    "homepage": "https://github.com/samolego/Canta"
+  },
+  {
+    "id": "swiftbackup", "name": "Swift Backup", "category": "Advanced",
+    "summary": "Backs up apps to the cloud. App data needs root.",
+    "package": "org.swiftapps.swiftbackup",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup"
+  },
+  {
+    "id": "pmx", "name": "Permission Manager X", "category": "Advanced",
+    "summary": "Fine control over what each app may do, including hidden permissions.",
+    "package": "com.mirfatif.permissionmanagerx",
+    "source": { "kind": "github", "repo": "mirfatif/PermissionManagerX", "asset": "^PMX_v[0-9.]+\\.apk$" },
+    "homepage": "https://github.com/mirfatif/PermissionManagerX"
+  }
+]

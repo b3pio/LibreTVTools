@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "libre-tv-tools",
+  "mainBinaryName": "libre-tv-tools",
+  "bundle": {
+    "publisher": "Libre TV Tools",
+    "targets": ["deb", "rpm", "appimage", "pacman"],
+    "icon": ["icons/128x128.png", "icons/32x32.png", "icons/icon.png"],
+    "linux": {
+      "appimage": {
+        "files": {
+          "/usr/share/licenses/libre-tv-tools/LICENSE": "../LICENSE"
+        }
+      },
+      "deb": {
+        "section": "utils",
+        "recommends": ["xdg-utils"],
+        "desktopTemplate": "../packaging/linux/libre-tv-tools.desktop",
+        "files": {
+          "/usr/lib/udev/rules.d/70-libre-tv-tools.rules": "../packaging/linux/70-libre-tv-tools.rules",
+          "/usr/share/icons/hicolor/scalable/apps/libre-tv-tools.svg": "../branding/icon.svg",
+          "/usr/share/doc/libre-tv-tools/copyright": "../packaging/linux/copyright"
+        }
+      },
+      "rpm": {
+        "recommends": ["xdg-utils"],
+        "desktopTemplate": "../packaging/linux/libre-tv-tools.desktop",
+        "files": {
+          "/usr/lib/udev/rules.d/70-libre-tv-tools.rules": "../packaging/linux/70-libre-tv-tools.rules",
+          "/usr/share/icons/hicolor/scalable/apps/libre-tv-tools.svg": "../branding/icon.svg",
+          "/usr/share/licenses/libre-tv-tools/LICENSE": "../LICENSE"
+        }
+      },
+      "pacman": {
+        "pkgname": "libre-tv-tools",
+        "optdepends": ["xdg-utils: open links and folders"],
+        "desktopTemplate": "../packaging/linux/libre-tv-tools.desktop",
+        "files": {
+          "/usr/lib/udev/rules.d/70-libre-tv-tools.rules": "../packaging/linux/70-libre-tv-tools.rules",
+          "/usr/share/icons/hicolor/scalable/apps/libre-tv-tools.svg": "../branding/icon.svg",
+          "/usr/share/licenses/libre-tv-tools/LICENSE": "../LICENSE"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Turns the PKGBUILD that Tauri writes into a package for pacman.
+FROM docker.io/library/archlinux:base-devel
+RUN useradd -m build
