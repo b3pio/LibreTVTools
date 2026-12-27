@@ -202,6 +202,7 @@ publishes for it. The others rely on HTTPS alone.
 | StreamVault | [Davidona/StreamVault-IPTV](https://github.com/Davidona/StreamVault-IPTV) | Yes |
 | Projectivy Launcher | [spocky/miproja1](https://github.com/spocky/miproja1) | Yes |
 | LTvLauncher | [leanbitlab-org/LtvLauncher](https://github.com/leanbitlab-org/LtvLauncher) | Yes |
+| L2TvLauncher | [LeanBitLab/L2TvLauncher](https://github.com/LeanBitLab/L2TvLauncher) | Yes |
 | Arc Launcher | [meddouribadis/arclauncher](https://github.com/meddouribadis/arclauncher) | Yes |
 | Monet Launcher | [Klevico/Monet-Launcher](https://github.com/Klevico/Monet-Launcher) | Yes |
 | AT4K Launcher | [avadhesh18/at4k](https://github.com/avadhesh18/at4k) | Yes |
@@ -218,7 +219,7 @@ publishes for it. The others rely on HTTPS alone.
 | Canta | [samolego/Canta](https://github.com/samolego/Canta) | Yes |
 | Permission Manager X | [mirfatif/PermissionManagerX](https://github.com/mirfatif/PermissionManagerX) | Yes |
 | Aurora Store (F-Droid build) | [f-droid.org](https://f-droid.org) | No |
-| TiviMate, Kodi, Stremio, Wiseplay, Button Mapper, File Manager +, Swift Backup | Play Store page, opened on the TV | Play Store |
+| TiviMate, Kodi, Stremio, Wiseplay, MagCaster IPTV, Button Mapper, File Manager +, Swift Backup | Play Store page, opened on the TV | Play Store |
 
 - Aurora Store is listed twice: the F-Droid build and the developer build are signed with different keys, so
   one cannot update the other.

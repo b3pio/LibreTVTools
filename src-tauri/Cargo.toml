@@ -1,6 +1,6 @@
 [package]
 name = "libre-tv-tools"
-version = "0.1.0"
+version = "0.1.1"
 description = "Manage Android TV and Google TV devices over ADB"
 license = "GPL-3.0-only"
 edition = "2021"

@@ -69,7 +69,7 @@ export default async (d) => {
 
   // An earlier run that stopped half-way leaves this behind.
   adb("pm enable com.google.android.tvlauncher");
-  for (const pkg of ["me.efesser.flauncher", "com.leanbitlab.ltvL", "com.omeda.arc", "com.klevico.monet", "com.overdevs.at4k", "ps.salsa.tvlauncher"]) if (installed(pkg)) adb(`pm uninstall ${pkg}`);
+  for (const pkg of ["me.efesser.flauncher", "com.leanbitlab.ltvL", "com.leanbitlab.l2tvlauncher", "com.omeda.arc", "com.klevico.monet", "com.overdevs.at4k", "ps.salsa.tvlauncher"]) if (installed(pkg)) adb(`pm uninstall ${pkg}`);
   await d.eval("window.__tv.queryClient.invalidateQueries()");
 
   await go("devices");
@@ -88,7 +88,7 @@ export default async (d) => {
 
   await go("home");
   await d.waitFor("document.querySelector('main').innerText.includes('LTvLauncher')", 15000, "home screens to install");
-  for (const [name, pkg] of Object.entries({ LTvLauncher: "com.leanbitlab.ltvL", "Arc Launcher": "com.omeda.arc", "Monet Launcher": "com.klevico.monet", "AT4K Launcher": "com.overdevs.at4k", "Salsa TV": "ps.salsa.tvlauncher" })) {
+  for (const [name, pkg] of Object.entries({ LTvLauncher: "com.leanbitlab.ltvL", L2TvLauncher: "com.leanbitlab.l2tvlauncher", "Arc Launcher": "com.omeda.arc", "Monet Launcher": "com.klevico.monet", "AT4K Launcher": "com.overdevs.at4k", "Salsa TV": "ps.salsa.tvlauncher" })) {
     await rowButton(name, "Install");
     const job = await jobEnd(`Install ${name}`);
     check(`${name} installs from the Home screen page`, job.state === "done" && installed(pkg), JSON.stringify(job));

@@ -71,6 +71,13 @@
     "homepage": "https://play.google.com/store/apps/details?id=com.wiseplay"
   },
   {
+    "id": "magcaster", "name": "MagCaster IPTV", "category": "Live TV",
+    "summary": "IPTV player with a TV guide for M3U playlists, Xtream Codes and Stalker portals. Add your own provider.",
+    "package": "com.kam.magplayer",
+    "source": { "kind": "play" },
+    "homepage": "https://play.google.com/store/apps/details?id=com.kam.magplayer"
+  },
+  {
     "id": "m3uandroid", "name": "M3UAndroid", "category": "Live TV",
     "summary": "Open-source IPTV player.",
     "package": "com.m3u.smartphone",
@@ -113,6 +120,14 @@
     "package": "com.leanbitlab.ltvL",
     "source": { "kind": "github", "repo": "leanbitlab-org/LtvLauncher", "asset": "{abi}-release\\.apk$" },
     "homepage": "https://github.com/leanbitlab-org/LtvLauncher",
+    "next": "Make it the home screen on the Home screen page."
+  },
+  {
+    "id": "l2tvlauncher", "name": "L2TvLauncher", "category": "Home screens",
+    "summary": "LTvLauncher rebuilt by its developer to be much smaller, with Continue Watching and weather built in. Open source.",
+    "package": "com.leanbitlab.l2tvlauncher",
+    "source": { "kind": "github", "repo": "LeanBitLab/L2TvLauncher", "asset": "^L2TvLauncher-{abi}-release\\.apk$" },
+    "homepage": "https://github.com/LeanBitLab/L2TvLauncher",
     "next": "Make it the home screen on the Home screen page."
   },
   {
